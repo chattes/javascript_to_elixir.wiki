@@ -27,7 +27,7 @@ IO.inspect double
 
 ## Another way to write Anonymous Functions
 numbers = [1, 2, 3]
-double = Enum.map( numbers , fn(number) -> number * 2 end )
+double = Enum.map( numbers , &(&1 * 2 ))
 IO.inspect double
 ```
 
