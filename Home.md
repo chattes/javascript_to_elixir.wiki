@@ -32,6 +32,29 @@ IO.inspect double
 ```
 
 ## Pattern Matching
-Elixir has pretty powerful pattern matching and can be used in Function Signatures and Case Statements
+Elixir has pretty powerful pattern matching and can be used in Function Signatures and Case Statements.
+Javascript has something similarish with ES6, Object Destructuring
+
+### Javascript
+```
+[a, b, ...rest] = [10, 20, 30, 40, 50];
+console.log(a); // 10
+console.log(b); // 20
+console.log(rest); // [30, 40, 50]
+
+// Following Elixirs patter we can write a Recursive function by Destructuring using [head , ...tail]
+[head, ...tail ] = [10, 20, 30, 40, 50];
+```
+### Elxir
+```
+TODO
+```
+
+## Javascript Objects and Elixir Maps
+
+## Keyword Lists in Elixir
+
+
+
 
 
