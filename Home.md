@@ -31,4 +31,7 @@ double = Enum.map( numbers , &(&1 * 2 ))
 IO.inspect double
 ```
 
+## Pattern Matching
+Elixir has pretty powerful pattern matching and can be used in Function Signatures and Case Statements
+
 
