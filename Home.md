@@ -52,6 +52,30 @@ TODO
 
 ## Javascript Objects and Elixir Maps
 
+### Javascript Object
+```
+customer = { name: 'John Doe',
+  address: '255 Wellington Street West',
+  city: 'Toronto',
+  hobbies: [ 'cooking', 'fishing', 'photography' ] }
+
+// Destructuring in JS
+{name: customer_name} = customer
+// Shorthand Syntax
+{name} = customer
+```
+
+### Elixir Map
+```
+customer = %{ name: "John Doe"
+  address: "255 Wellington Street West",
+  city: "Toronto",
+  hobbies: ["cooking", "fishing", "photography"]
+}
+# Pattern Match - map
+%{ name: customer_name } = customer
+```
+
 ## Keyword Lists in Elixir
 
 
