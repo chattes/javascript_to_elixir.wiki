@@ -63,6 +63,9 @@ customer = { name: 'John Doe',
 {name: customer_name} = customer
 // Shorthand Syntax
 {name} = customer
+
+//Access
+console.log(customer.name)
 ```
 
 ### Elixir Map
@@ -74,6 +77,11 @@ customer = %{ name: "John Doe"
 }
 # Pattern Match - map
 %{ name: customer_name } = customer
+
+#Access
+IO.puts customer[:address]
+IO.puts customer.address
+ 
 ```
 
 ## Keyword Lists in Elixir
