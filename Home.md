@@ -86,6 +86,27 @@ IO.puts customer.address
 
 ## Keyword Lists in Elixir
 
+## Iterating a List
+
+### Javascript
+```
+for( let value of my_list ){
+console.log(value*value)
+}
+//4
+//16
+//36
+```
+
+### Elixir
+```
+my_list = [2, 4, 6]
+#[2, 4, 6]
+for value <- my_list, do: value * value
+#[4, 16, 36]
+```
+
+
 
 
 
