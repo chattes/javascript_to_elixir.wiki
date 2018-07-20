@@ -37,6 +37,8 @@ Javascript has something similarish with ES6, Object Destructuring
 
 ### Javascript
 ```
+const { id: userId } = { id: 'xxxx-xxxxx', name: 'John Doe' };
+
 [a, b, ...rest] = [10, 20, 30, 40, 50];
 console.log(a); // 10
 console.log(b); // 20
@@ -47,7 +49,10 @@ console.log(rest); // [30, 40, 50]
 ```
 ### Elxir
 ```
-TODO
+user = %{name: "Tom", age: 23}
+%{name: username} = user
+
+[head | tail] = [1, 2, 3]
 ```
 
 ## Javascript Objects and Elixir Maps
