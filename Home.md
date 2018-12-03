@@ -1,7 +1,7 @@
 ## Named Functions
 
 ### Javascript
-`const hello = () => console.log("Hello World")`
+`function hello() { console.log("Hello World") }`
 ### Elixir
 ```
 defmodule HelloWorld do 
