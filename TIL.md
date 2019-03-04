@@ -11,14 +11,14 @@ Instead of match
     end)
 ```
 Filter and Map and Extract nth Element of Tuple
-`
+```
 iex(43)> test                                                                                  
 [ok: %{"a" => "one"}, error: %{"b" => "two"}]
 iex(44)> test |> Enum.filter(&match?({:ok, _},&1)) |> Enum.map(&(&1 |> elem(1)))
 [%{"a" => "one"}]
-`
+```
 Executing Anonymous function in a pipeline
- `
+ ```
    data 
     |> Enum.map(&elem(&1, 1))
     |> write_poi
@@ -26,4 +26,4 @@ Executing Anonymous function in a pipeline
           {:ok, data} -> IO.puts("Wrote #{Enum.count(data)} records succesfully")
           _ -> IO.puts("Failed to write records to File")
         end).()
-`
+```
