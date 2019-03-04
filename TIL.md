@@ -1,5 +1,5 @@
 Filtering a Collection with Pattern Matching
-`
+```
 iex(33)> test                                   
 [ok: %{"a" => "one"}, error: %{"b" => "two"}]
 iex(34)> Enum.filter(test, &match?({:ok, _},&1))
@@ -9,7 +9,7 @@ Instead of match
       {:ok, _value} -> true
       _ -> false
     end)
-`
+```
 Filter and Map and Extract nth Element of Tuple
 `
 iex(43)> test                                                                                  
